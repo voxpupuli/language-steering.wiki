@@ -18,7 +18,7 @@ Most of our meetings are private so that we can speak freely, but all decisions 
 - Lightly edited meeting notes will be published after each meeting
 - At least one public Town Hall style meeting a year
     - we will likely do this both virtually and in person at CfgMgmtCamp
-- Quarterly activity report
+- Quarterly informal activity report
 - Versioned specification set(s) published as needed, but no more frequently than annually
     - we will best-effort provide reference implementations and conformance testing when possible and appropriate
 
