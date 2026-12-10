@@ -10,13 +10,16 @@ These options are mostly _policy_ decisions. We can solve the technological prob
  
 I can add support for resolving `openvox` dependencies. This is the "proper" and accurate solution, but it means that modules that don't explicitly declare `openvox` support may not resolve correctly.
 
+#### Soft fail to the other
+
+We can support both labels, but if a module declares a requirement on the "wrong" implementation only, then internally swap the labels. This would attempt to resolve all dependencies accurately and fall back to a "best guess". It would still have a certain rate of inaccurate resolutions.
+
 
 ### Make the labels aliases
 
 This would resolve either `openvox` or `puppet` identically. This would resolve all `Puppetfiles` relatively accurately today, but as soon as the implementations begin to diverge in meaningful ways it will become more difficult to specify dependencies properly.
 
-
-### Maintain a feature map
+#### Maintain a feature map
 
 Alias the labels like above, but also keep a map of which Puppet versions map to which OpenVox versions in light of the features they support. This is the most work and the most ongoing maintenance effort and I don't want to do it.
 
