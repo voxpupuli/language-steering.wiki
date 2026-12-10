@@ -12,7 +12,7 @@ I can add support for resolving `openvox` dependencies. This is the "proper" and
 
 #### Soft fail to the other
 
-We can support both labels, but if a module declares a requirement on the "wrong" implementation only, then internally swap the labels. This would attempt to resolve all dependencies accurately and fall back to a "best guess". It would still have a certain rate of inaccurate resolutions.
+We can support both labels, but if a module declares a requirement on the "wrong" implementation only, then internally load the other as if were the one required. This would attempt to resolve all dependencies accurately and fall back to a "best guess". It would still have a certain rate of inaccurate resolutions because version numbers are not going to be consistent.
 
 
 ### Make the labels aliases
