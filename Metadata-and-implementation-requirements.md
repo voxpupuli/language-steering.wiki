@@ -1,6 +1,6 @@
 We have reached a minor crisis point with regards to dependency resolution. The Puppetfile resolver no longer resolves properly because it has an internal implicit `puppet` dependency. This means that OpenBolt projects no longer work properly and any tooling that uses the library resolves incorrect (usually old) dependencies.
 
-For example, `puppet-prometheus` resolves a dependency on `puppet-archive-8.1.0` because `9.0` no longer includes a `puppet` requirement.
+For example, `puppet-prometheus` resolves a dependency on `puppet-archive-8.1.0` because `9.0` no longer includes a `puppet` requirement. See https://github.com/voxpupuli/puppet-archive/blob/master/metadata.json#L70-L75
 
 ## Possible solutions
 
